@@ -1,0 +1,19 @@
+For your Sales Data Analysis project, you are using the pandas library.
+So your requirements.txt file should contain:
+
+📄 Create a file named:
+requirements.txt
+📌 Add this inside:
+pandas
+✅ Optional (More Professional Version)
+If you want to specify version (recommended for GitHub projects):
+pandas>=2.0.0
+
+This means:
+Install pandas version 2.0.0 or higher.
+
+💡 Why is this needed?
+When someone downloads your project, they can simply run:
+pip install -r requirements.txt
+And all required libraries will be installed automatically.
+Since this project only uses pandas, no other libraries are needed.
